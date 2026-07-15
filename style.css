@@ -1,0 +1,113 @@
+body {
+    font-family: Arial, sans-serif; /* if Arial not found on the device uses sans-serif */
+    line-height: 1.6;
+    color: #333;
+    max-width: 800px;
+    margin: 0 auto; /* centering everything in the body of the page */
+    padding: 20px;
+    background-color: #f9f5eb;
+}
+
+.page-title {
+    background-color: #8b4513;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.page-title h1 {
+    color: white;
+    margin: 0;
+}
+
+h1 {
+    color: #8b4513;
+    text-align: center;
+    margin-bottom: 20px;   
+}
+
+h2 {
+    color: #A0522D;
+    border-bottom: 2px solid #DE8887;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+p {
+    margin-bottom: 15px;
+}
+
+ul, ol {
+    margin-bottom: 20px;
+    padding-left: 30px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.recipe-info {
+    background-color: #FFFBDC;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.recipe-info p {
+    margin: 10px 0; /* up&down = 10px, left&right = 0 */
+}
+
+.ingredients, .instructions, .tips {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.ingredients li {
+    padding: 5px 0;
+}
+
+.instructions li {
+    padding: 8px 0;
+}
+
+.tips li:hover {
+    background-color: #fff8dc;
+    transition: background-color 0.3s ease;
+}
+
+.related-recipes {
+    background-color: #f5f4ed;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.related-recipes a {
+    text-decoration: none;
+    color: #884513;
+}
+
+.related-recipes a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    color: #777;
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid #ddd;
+    font-size: 0.9em;
+}
